@@ -1,30 +1,48 @@
 <main class="profile-screen">
   <div class="profile-layout">
-    <section aria-labelledby="profile-username" class="profile-details">
+    <section aria-labelledby="profile-username" class="profile-details" anvil:name="info">
       <h1 id="profile-username" anvil:name="name">Pryzmm</h1>
 
       <div class="profile-achievements-heading">
         <anvil-dropzone name="$dz_2omsxs"></anvil-dropzone>
       </div>
+      <style>
+  div ol {
+    margin-bottom: 60px !important;
+  }
+  ol:last-of-type li {
+    border: none !important;
+  }
+</style>
       <ol class="profile-achievements">
         <li>
-          <anvil-component type="Image" name="image_1" prop:height="32" prop:source="_/theme/white_minehut.png" prop:display_mode="zoom_to_fill"></anvil-component>
-          <h3>Moderator at Minehut since May 8th, 2024</h3>
+          <anvil-component type="Image" name="minehutLogo" prop:height="32" prop:source="_/theme/white_minehut.png" prop:display_mode="zoom_to_fill"></anvil-component>
+          <h3 anvil:name="minehutText">
+            Moderator at Minehut since May 8th, 2024
+          </h3>
         </li>
         <li>
-          <anvil-component type="Image" name="image_2" prop:height="32" prop:source="_/theme/white_minehut.png" prop:display_mode="zoom_to_fill"></anvil-component>
-          <h3>Creator and maintainer of the Split Self Minecraft mod</h3>
+          <anvil-component type="Image" name="minecraftLogo" prop:height="32" prop:source="_/theme/white_minecraft.png" prop:display_mode="zoom_to_fill"></anvil-component>
+          <h3 anvil:name="splitSelfText">
+            Creator and maintainer of the Split Self Minecraft mod
+          </h3>
         </li>
         <li>
-          <anvil-component type="Image" name="image_3" prop:height="32" prop:source="_/theme/white_minehut.png" prop:display_mode="zoom_to_fill"></anvil-component>
-          <h3>Java/C# Developer</h3>
+          <anvil-component type="Image" name="javaLogo" prop:height="32" prop:source="_/theme/white_java.png" prop:display_mode="zoom_to_fill"></anvil-component>
+          <h3 anvil:name="javaText">Java/C# Developer</h3>
         </li>
+      </ol>
+      <ol class="profile-achievements">
+        <li>
+        <anvil-component type="Image" name="discordLogo" prop:height="32" prop:source="_/theme/white_discord.png" prop:display_mode="zoom_to_fill"></anvil-component>
+        <h2 anvil:name="discordText"><a href="https://discord.gg/DMNymXEe" style="color: #ccccff;">@pryzmm.</a>
+        </h2></li>
       </ol>
     </section>
 
-    <aside aria-label="Profile picture" class="profile-visual">
+    <aside aria-label="Profile picture" class="profile-visual" anvil:name="picture">
       <div role="img" aria-label="Square profile picture placeholder" class="profile-picture" anvil:name="pfpborder">
-        <anvil-component type="Image" name="pfp" prop:margin='["0","0","0","0"]' prop:source="_/theme/Untitled.png" prop:display_mode="shrink_to_fit"></anvil-component>
+        <anvil-component type="Image" name="pfp" prop:margin='["0","0","0","0"]' prop:source="_/theme/pryzmm.png" prop:display_mode="shrink_to_fit"></anvil-component>
       </div>
     </aside>
   </div>
