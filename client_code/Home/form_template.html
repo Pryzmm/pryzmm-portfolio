@@ -1,119 +1,31 @@
-<div class="portfolio-site" id="top">
-  <header class="portfolio-header">
-    <a class="portfolio-brand" href="#top" aria-label="Your Name, home">
-      <span class="portfolio-brand-mark" aria-hidden="true">✳</span>
-      <span>YOUR NAME</span>
-    </a>
-    <nav class="portfolio-nav" aria-label="Main navigation">
-      <a href="#work">Work</a>
-      <a href="#about">About</a>
-      <a class="portfolio-nav-cta" href="#contact">Let’s talk <span aria-hidden="true">↗</span></a>
-    </nav>
-  </header>
+<main class="profile-screen">
+  <div class="profile-layout">
+    <section aria-labelledby="profile-username" class="profile-details">
+      <h1 id="profile-username" anvil:name="name">Pryzmm</h1>
 
-  <main>
-    <section class="portfolio-hero" aria-labelledby="portfolio-title">
-      <div class="portfolio-hero-copy">
-        <p class="portfolio-kicker"><span class="portfolio-kicker-line"></span> YOUR ROLE · YOUR SPECIALTY</p>
-        <h1 id="portfolio-title">Thoughtful work.<br><em>Made to matter.</em></h1>
-        <p class="portfolio-intro">I turn complex ideas into clear, useful experiences. This is where you can introduce what you do, who you do it for, and what makes your approach yours.</p>
-        <div class="portfolio-hero-actions">
-          <a class="portfolio-button portfolio-button-primary" href="#work">Explore my work <span aria-hidden="true">↓</span></a>
-          <a class="portfolio-text-link" href="#about">A little about me <span aria-hidden="true">↗</span></a>
-        </div>
-        <p class="portfolio-location"><span aria-hidden="true">✳</span> Based in [Your City] · Working everywhere</p>
+      <div class="profile-achievements-heading">
+        <anvil-dropzone name="$dz_2omsxs"></anvil-dropzone>
       </div>
-
-      <div class="portfolio-hero-art" aria-hidden="true">
-        <div class="portfolio-art-grid"></div>
-        <div class="portfolio-art-orbit"></div>
-        <div class="portfolio-art-sun"></div>
-        <div class="portfolio-art-sticker">MAKE<br>IT<br>MATTER<span>✳</span></div>
-        <div class="portfolio-art-note"><span>GOOD IDEAS</span><strong>START<br>WITH WHY.</strong><i>↗</i></div>
-        <div class="portfolio-art-index">PORTFOLIO / 2026</div>
-      </div>
+      <ol class="profile-achievements">
+        <li>
+          <anvil-component type="Image" name="image_1" prop:height="32" prop:source="_/theme/white_minehut.png" prop:display_mode="zoom_to_fill"></anvil-component>
+          <h3>Moderator at Minehut since May 8th, 2024</h3>
+        </li>
+        <li>
+          <anvil-component type="Image" name="image_2" prop:height="32" prop:source="_/theme/white_minehut.png" prop:display_mode="zoom_to_fill"></anvil-component>
+          <h3>Creator and maintainer of the Split Self Minecraft mod</h3>
+        </li>
+        <li>
+          <anvil-component type="Image" name="image_3" prop:height="32" prop:source="_/theme/white_minehut.png" prop:display_mode="zoom_to_fill"></anvil-component>
+          <h3>Java/C# Developer</h3>
+        </li>
+      </ol>
     </section>
 
-    <div class="portfolio-marquee" aria-label="Selected work and creative practice">
-      <span>Curiosity</span><b aria-hidden="true">✳</b><span>Clarity</span><b aria-hidden="true">✳</b><span>Craft</span><b aria-hidden="true">✳</b><span>Good things, made together</span>
-    </div>
-
-    <section class="portfolio-section portfolio-work" id="work" aria-labelledby="work-title">
-      <div class="portfolio-section-heading">
-        <div>
-          <p class="portfolio-kicker">01 / A FEW FAVORITES</p>
-          <h2 id="work-title">Selected work<span class="portfolio-heading-dot">.</span></h2>
-        </div>
-        <p>Three projects that show how you think, what you make, and the difference your work creates.</p>
+    <aside aria-label="Profile picture" class="profile-visual">
+      <div role="img" aria-label="Square profile picture placeholder" class="profile-picture" anvil:name="pfpborder">
+        <anvil-component type="Image" name="pfp" prop:margin='["0","0","0","0"]' prop:source="_/theme/Untitled.png" prop:display_mode="shrink_to_fit"></anvil-component>
       </div>
-
-      <div class="portfolio-work-grid">
-        <article class="portfolio-project">
-          <div class="portfolio-project-art portfolio-project-art-one" aria-hidden="true">
-            <span class="portfolio-art-tag">PROJECT 01</span>
-            <span class="portfolio-project-word">A BETTER<br>WAY FORWARD</span>
-            <span class="portfolio-project-shape"></span>
-          </div>
-          <div class="portfolio-project-meta"><span>PROJECT NAME</span><span>YOUR SPECIALTY</span></div>
-          <h3>Make a strong first impression.</h3>
-          <p>Share the challenge, your contribution, and the outcome in a sentence or two.</p>
-        </article>
-
-        <article class="portfolio-project">
-          <div class="portfolio-project-art portfolio-project-art-two" aria-hidden="true">
-            <span class="portfolio-art-tag">PROJECT 02</span>
-            <span class="portfolio-project-window"><i></i><i></i><i></i><b>Less noise.<br>More signal.</b></span>
-            <span class="portfolio-project-spark">✳</span>
-          </div>
-          <div class="portfolio-project-meta"><span>PROJECT NAME</span><span>YOUR SPECIALTY</span></div>
-          <h3>Turn a knotty problem into a clear path.</h3>
-          <p>Show what changed because you were part of the team.</p>
-        </article>
-
-        <article class="portfolio-project">
-          <div class="portfolio-project-art portfolio-project-art-three" aria-hidden="true">
-            <span class="portfolio-art-tag">PROJECT 03</span>
-            <span class="portfolio-project-rings"><i></i><i></i><i></i></span>
-            <span class="portfolio-project-caption">GROW<br>WITH INTENT</span>
-          </div>
-          <div class="portfolio-project-meta"><span>PROJECT NAME</span><span>YOUR SPECIALTY</span></div>
-          <h3>Create a system that grows with the team.</h3>
-          <p>Give a little context on the people, the process, and the impact.</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="portfolio-about" id="about" aria-labelledby="about-title">
-      <div class="portfolio-about-mark" aria-hidden="true"><span>✳</span><small>A LITTLE<br>ABOUT ME</small></div>
-      <div class="portfolio-about-copy">
-        <p class="portfolio-kicker">02 / THE PERSON BEHIND THE WORK</p>
-        <h2 id="about-title">Good work is a team sport.</h2>
-        <p class="portfolio-about-lede">I’m [Your Name], a [your role] who believes the best ideas happen when curiosity meets care.</p>
-        <p>Use this space to tell your story in your own words: what you care about, how you like to work, and the perspective you bring. Keep it human. A few honest lines say more than a long list of buzzwords.</p>
-        <a class="portfolio-text-link" href="#contact">More about working together <span aria-hidden="true">↗</span></a>
-      </div>
-    </section>
-
-    <section class="portfolio-principles" aria-label="A few working principles">
-      <article><span>01</span><h3>Start with why.</h3><p>Listen closely. Find the real question worth solving.</p></article>
-      <article><span>02</span><h3>Make it tangible.</h3><p>Bring ideas to life early, learn, and make them better.</p></article>
-      <article><span>03</span><h3>Care about the details.</h3><p>Small choices add up to work that feels considered.</p></article>
-    </section>
-
-    <section class="portfolio-contact" id="contact" aria-labelledby="contact-title">
-      <div>
-        <p class="portfolio-kicker">03 / YOUR NEXT CHAPTER</p>
-        <h2 id="contact-title">Have a good one<br>in mind<span class="portfolio-heading-dot">?</span></h2>
-        <p>Tell me a little about it. I’d love to hear what you’re working on.</p>
-      </div>
-      <a class="portfolio-contact-link" href="mailto:hello@yourdomain.com">Let’s make it real <span aria-hidden="true">↗</span></a>
-      <span class="portfolio-contact-spark" aria-hidden="true">✳</span>
-    </section>
-  </main>
-
-  <footer class="portfolio-footer">
-    <a class="portfolio-brand" href="#top"><span class="portfolio-brand-mark" aria-hidden="true">✳</span><span>YOUR NAME</span></a>
-    <span>© 2026 · Made with intention</span>
-    <a href="mailto:hello@yourdomain.com">Say hello <span aria-hidden="true">↗</span></a>
-  </footer>
-</div>
+    </aside>
+  </div>
+</main>

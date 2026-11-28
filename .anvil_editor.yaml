@@ -1,12 +1,10 @@
 unique_ids:
   assets:
+    Untitled.png: '1795835047353300520932367.3341'
     theme.css: '1795832970252402039194022.03534'
+    white_minehut.png: '1795836116522672739319592.312'
   forms:
     Home: '1795832970331503503550797.48676'
-    Layouts.BaseLayout: '1795832970265500236771804.2727'
-    Layouts.FeaturesLayout: '1795832970317550411963341.6549'
-  modules:
-    ExamplePages: '1795832970300915977261234.493'
-    Layouts: '1795832970237214529060823.3823'
+  modules: {}
   scripts: {}
   server_modules: {}
