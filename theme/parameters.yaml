@@ -1,17 +1,18 @@
 color_scheme:
   colors:
-  - {color: '#176b87', name: Primary}
-  - {color: '#f7f8fa', name: Background}
-  - {color: '#ffffff', name: Surface}
-  - {color: '#1d2430', name: Text}
-  - {color: '#667085', name: Muted}
-  - {color: '#d8dee8', name: Border}
-  - {color: '#0e4254', name: Primary Dark}
-  - {color: 'rgba(23, 107, 135, 0.18)', name: Focus Ring}
+  - {color: '#18382f', name: Primary}
+  - {color: '#d8f36a', name: Accent}
+  - {color: '#f5f4ec', name: Background}
+  - {color: '#fffef8', name: Surface}
+  - {color: '#18211c', name: Text}
+  - {color: '#69756d', name: Muted}
+  - {color: '#d9ded5', name: Border}
+  - {color: '#102921', name: Primary Dark}
+  - {color: 'rgba(162, 194, 82, 0.25)', name: Focus Ring}
   - {color: '#ffffff', name: Control Background}
-  - {color: '#f9fbfc', name: Control Background Hover}
-  - {color: '#eef2f6', name: Control Disabled}
-  - {color: '#eef5f7', name: Surface Muted}
+  - {color: '#fafcf4', name: Control Background Hover}
+  - {color: '#eff1ec', name: Control Disabled}
+  - {color: '#ecefe6', name: Surface Muted}
 roles:
 - components: [Button]
   name: secondary-button
