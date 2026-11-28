@@ -1,6 +1,7 @@
 features: {custom_css: true, custom_html: true, ui: true}
-name: New Blank App 1
-package_name: New_Blank_App_1
+metadata: {description: '', logo_img: 'asset:pryzmm.png', title: Pryzmm}
+name: Pryzmm
+package_name: Pryzmm
 runtime_options:
   client_version: '3'
   server_spec: {base: python314}
