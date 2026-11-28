@@ -1,4 +1,4 @@
-features: {}
+features: {custom_css: true, custom_html: true, ui: true}
 name: New Blank App 1
 package_name: New_Blank_App_1
 runtime_options:
@@ -9,3 +9,5 @@ services:
 - client_config: {enable_split: true, enable_v2: true}
   server_config: {}
   source: /runtime/services/tables.yml
+startup: {module: Home, type: form}
+startup_form: null
